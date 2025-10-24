@@ -20,6 +20,50 @@ Using Stripe API, you can:
 Note that this sample documentation considers only one functionality: Check the credit card balance
 
 ## Balance Functionality
-Using this functionality, you can check the current balance on a credit card. Since 
+Using this functionality, you can check the current balance on a credit card. 
+
+* Type of operation: `GET`
+* End-point for this operation: `{{baseUrl}}/v1/balance`
+
+Responses:
+
+`Response Code 200:OK`
+
+`{
+    "object": "balance",
+    "available": [
+        {
+            "amount": 0,
+            "currency": "eur",
+            "source_types": {
+                "card": 0
+            }
+        }
+    ],
+    "livemode": false,
+    "pending": [
+        {
+            "amount": 0,
+            "currency": "eur",
+            "source_types": {
+                "card": 0
+            }
+        }
+    ],
+    "refund_and_dispute_prefunding": {
+        "available": [
+            {
+                "amount": 0,
+                "currency": "eur"
+            }
+        ],
+        "pending": [
+            {
+                "amount": 0,
+                "currency": "eur"
+            }
+        ]
+    }
+}`
 
 
